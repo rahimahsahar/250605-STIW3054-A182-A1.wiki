@@ -5,7 +5,14 @@
 ![output4](https://user-images.githubusercontent.com/47625869/54448215-2432a780-4786-11e9-92d0-0abef5940095.png)
 
 
-**### Youtube Link**
+### **Youtube Link**
 https://www.youtube.com/watch?v=kPfLt6SN2h0&feature=youtu.be
 
-**### Class Diagram**
+
+### **Class Diagram**
+![Class diagram](https://user-images.githubusercontent.com/47625869/54448498-e1250400-4786-11e9-8f77-5efb777f6b0b.png)
+
+
+### **References**
+https://github.com/STIW3054-A182/Assignments/blob/master/carroll2005.pdf
+https://www.objectaid.com/home
